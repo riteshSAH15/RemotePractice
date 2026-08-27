@@ -1,0 +1,3 @@
+Practice 2:
+
+Created a repo in remote and cloned it to local.
